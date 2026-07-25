@@ -13,6 +13,14 @@ heading, dated, before the tag is pushed.
 
 ### Added
 
+- `docs/frontend-design.md` — the design record for the tldraw canvas
+  frontend: feasibility over the existing introspection/supervision surfaces,
+  the Mermaid interchange decision (canonical projection + a fail-closed
+  "loops profile" for the edit channel), the differentiation argument versus
+  canvas-is-the-program tools, the engineering-factory-modelling thesis and
+  its SPC measurement layer, the tldraw offline file-first architecture,
+  the layered-layout decision, and the v0/v1/v2 roadmap.
+
 - `examples/engineer.loop.ts` — an engineer, end to end: a Tend loop that
   picks up the next ready GitHub issue and works it through research, plan,
   a complexity-gated human approval, a build loop with an adversarial review
